@@ -6,8 +6,8 @@ This project applies a Convolutional Neural Network (CNN) to the classification 
 
 The project was developed using Python and PyTorch, with Google Colab providing GPU acceleration (Tesla T4) during model training.
 
-**Author:** Sylvester Adade  
-**Index Number:** UEB3508323
+**Author:** Oteng Abigail Kyeraa  
+**Index Number:** UEB3503323
 **Course:** Artificial Intelligence (Machine Learning Project)
 
 ---
